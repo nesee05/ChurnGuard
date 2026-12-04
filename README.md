@@ -1,4 +1,5 @@
 # ChurnGuard: Customer Churn Prediction & Analytics Platform
+**Live demo:** https://churnguard-pro.streamlit.app
 
 Educational app that estimates which telecom customers are at risk of churning.
 It does **not** predict when a customer will leave.
