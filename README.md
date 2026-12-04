@@ -12,6 +12,23 @@ Needs Python 3.12 or 3.13. Run these inside the ChurnGuard folder.
     .\venv\Scripts\python.exe -m unittest discover tests
     .\venv\Scripts\python.exe -m streamlit run app.py
 
+## Screenshots
+
+### Overview
+![Overview dashboard](screenshots/overview.png)
+
+### Churn Analytics
+![Churn analytics](screenshots/analytics.png)
+
+### Model Performance
+![Model performance](screenshots/models.png)
+
+### Churn Prediction
+![Prediction result](screenshots/prediction.png)
+
+### High-Risk Customers
+![High-risk customers](screenshots/risk.png)
+
 ## How the files connect
 | File | Role |
 |---|---|
